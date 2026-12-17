@@ -1,0 +1,30 @@
+esphome:
+  name: comfofan-control
+
+esp32:
+  board: esp32dev
+  framework:
+    type: arduino
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+api:
+  encryption:
+    key: !secret api_key
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+output:
+  - platform: ledc
+    pin: GPIO18
+    frequency: 1000 Hz
+    id: comfofan_pwm
+
+fan:
+  - platform: speed
+    output: comfofan_pwm
+    name: "ComfoFan Speed"

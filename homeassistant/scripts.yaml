@@ -1,0 +1,26 @@
+ventilation_low:
+  alias: Ventilation Low
+  sequence:
+    - action: fan.set_percentage
+      target:
+        entity_id: fan.storage_ventilation_fan_control_storage_comfofan_speed
+      data:
+        percentage: 10
+
+ventilation_medium:
+  alias: Ventilation Medium
+  sequence:
+    - action: fan.set_percentage
+      target:
+        entity_id: fan.storage_ventilation_fan_control_storage_comfofan_speed
+      data:
+        percentage: 50
+
+ventilation_high:
+  alias: Ventilation High
+  sequence:
+    - action: fan.set_percentage
+      target:
+        entity_id: fan.storage_ventilation_fan_control_storage_comfofan_speed
+      data:
+        percentage: 80

@@ -1,0 +1,58 @@
+# Replace sensor.bathroom_humidity with your own humidity sensor entity ID.
+- alias: Humidity above 65%
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.bathroom_humidity
+      above: 65
+      for: "00:02:00"
+  conditions:
+    - condition: time
+      after: "07:00:00"
+      before: "01:00:00"
+  actions:
+    - action: script.turn_on
+      target:
+        entity_id: script.ventilation_high
+    - action: timer.start
+      target:
+        entity_id: timer.ventilation_boost_cap
+
+- alias: Humidity below 55%
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.bathroom_humidity
+      below: 55
+  actions:
+    - action: fan.turn_off
+      target:
+        entity_id: fan.storage_ventilation_fan_control_storage_comfofan_speed
+    - action: timer.cancel
+      target:
+        entity_id: timer.ventilation_boost_cap
+
+- alias: Run every 5 minutes while humidity above 65%
+  triggers:
+    - trigger: time_pattern
+      minutes: "/5"
+  conditions:
+    - condition: numeric_state
+      entity_id: sensor.bathroom_humidity
+      above: 65
+    - condition: state
+      entity_id: timer.ventilation_boost_cap
+      state: active
+  actions:
+    - action: script.turn_on
+      target:
+        entity_id: script.ventilation_high
+
+- alias: Ventilation timer finished
+  triggers:
+    - trigger: event
+      event_type: timer.finished
+      event_data:
+        entity_id: timer.ventilation_boost_cap
+  actions:
+    - action: script.turn_on
+      target:
+        entity_id: script.ventilation_low
