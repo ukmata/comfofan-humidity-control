@@ -1,5 +1,7 @@
 # ComfoFan humidity control (ESP32 + Home Assistant)
 
+I started this project to make my ventilation system smart. I wanted it to respond to sensors automatically, and I wanted to be able to turn it on from my phone.
+
 Controls a Zehnder ComfoFan S Hygro via its 0-10V input, using an ESP32 PWM output and a PWM-to-0-10V module.
 Home Assistant sets presets (10%, 50%, 80%) and runs humidity-triggered boosts with a 45-minute cap.
 
@@ -9,7 +11,12 @@ Home Assistant sets presets (10%, 50%, 80%) and runs humidity-triggered boosts w
 - ESP32 (esp32dev board)
 - PWM-to-0-10V module (3.3V input, jumper set to 5V, 12-30V supply from the ComfoFan 12V)
 - Zigbee humidity sensor in the bathroom
+- Wireless wall switch for the ComfoFan (still in use)
 - Home Assistant
+
+![Wireless wall switch for the ComfoFan](docs/photos/wireless-wall-switch.jpg)
+
+Wireless wall switch: buttons 1 and 3 on the left, button 2 and a timer symbol on the right.
 
 ## Installation
 
