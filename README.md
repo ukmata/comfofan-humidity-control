@@ -25,7 +25,7 @@ Follow `docs/wiring.md`. Power the module from the ComfoFan 12V output, with the
 ### 3. Add the Home Assistant files
 1. Copy `homeassistant/timers.yaml`, `scripts.yaml` and `automations.yaml` into your config, or merge them into your existing files.
    If you use the Home Assistant UI editor rather than files, paste the YAML from each file into the matching editor instead.
-2. Replace `sensor.bathroom_humidity` in `automations.yaml` with your humidity sensor's entity ID.
+2. Replace `sensor.bathroom_humidity` in `automations.yaml` with your humidity sensor's entity ID. Any humidity sensor works, such as a Zigbee sensor added through Zigbee Home Automation (ZHA) or Zigbee2MQTT.
 3. Replace the fan entity ID in all three files with your own. Find it under Settings → Entities.
 4. Check the configuration, then restart Home Assistant.
 
