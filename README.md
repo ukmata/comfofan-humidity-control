@@ -11,6 +11,26 @@ Home Assistant sets presets (10%, 50%, 80%) and runs humidity-triggered boosts w
 - Zigbee humidity sensor in the bathroom
 - Home Assistant
 
+## Installation
+
+### 1. Wire the hardware
+Follow `docs/wiring.md`. Power the module from the ComfoFan 12V output, with the module jumper set to 5V.
+
+### 2. Flash the ESP32 with ESPHome
+1. Copy `esphome/secrets.yaml.example` to `esphome/secrets.yaml` and fill in your Wi-Fi details, API key and OTA password. Don't commit the real file.
+2. Install ESPHome, either as the Home Assistant add-on or with `pip install esphome`.
+3. Flash `esphome/comfofan-control.yaml` over USB the first time, then over Wi-Fi.
+4. Check the device appears under Settings → Devices & services → ESPHome.
+
+### 3. Add the Home Assistant files
+1. Copy `homeassistant/timers.yaml`, `scripts.yaml` and `automations.yaml` into your config, or merge them into your existing files.
+2. Replace `sensor.bathroom_humidity` in `automations.yaml` with your humidity sensor's entity ID.
+3. Replace the fan entity ID in all three files with your own. Find it under Settings → Entities.
+4. Check the configuration, then restart Home Assistant.
+
+### 4. Check the fan
+Run the Ventilation Low, Medium and High scripts. If you have a multimeter, compare the output voltage with the table in `docs/wiring.md`.
+
 ## Known limits
 - Open issue: the fan sometimes did not stop after 15 minutes. Cause not yet confirmed.
 - The 15-minute boost script is not included: it is untested.
