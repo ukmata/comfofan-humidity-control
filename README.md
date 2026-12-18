@@ -1,22 +1,25 @@
 # ComfoFan humidity control (ESP32 + Home Assistant)
 
-I started this project to make my ventilation system smart. I wanted it to respond to sensors automatically, and I wanted to be able to turn it on from my phone.
+I started this project to make my ventilation system smart. I wanted it to respond to sensors automatically and to turn it on from my phone.
 
-Controls a Zehnder ComfoFan S Hygro via its 0-10V input, using an ESP32 PWM output and a PWM-to-0-10V module.
-Home Assistant sets presets (10%, 50%, 80%) and runs humidity-triggered boosts with a 45-minute cap.
+This project controls a Zehnder ComfoFan S Hygro through its 0–10V input, using an ESP32 PWM output and a PWM-to-0–10V module. Home Assistant sets three presets (10%, 50% and 80%) and runs humidity-triggered boosts, capped at 45 minutes.
 
 ![ComfoFan interior with the PWM-to-0-10V module installed](docs/photos/comfofan-fan-interior-pwm-module.jpg)
 
 ## Hardware
 - ESP32 (esp32dev board)
-- PWM-to-0-10V module (3.3V input, jumper set to 5V, 12-30V supply from the ComfoFan 12V)
-- Zigbee humidity sensor in the bathroom
+- PWM-to-0–10V module (3.3V input, jumper set to 5V, 12–30V supply from the ComfoFan 12V)
+- Aqara Zigbee temperature and humidity sensor in the bathroom
 - Wireless wall switch for the ComfoFan (still in use)
-- Home Assistant
+- Home Assistant Green
+
+![Aqara Zigbee temperature and humidity sensor](docs/photos/aqara-temp-humidity-sensor.jpg)
 
 ![Wireless wall switch for the ComfoFan](docs/photos/wireless-wall-switch.jpg)
 
-Wireless wall switch: buttons 1 and 3 on the left, button 2 and a timer symbol on the right.
+Wireless wall switch: buttons 1 and 3 on the left, button 2 and a timer symbol on the right. Buttons 1, 2 and 3 run the fan at speed 1, 2 and 3 for 15 minutes. The timer symbol runs speed 3 for 15 minutes; hold it for a few seconds to run speed 3 for 30 minutes.
+
+![Home Assistant Green](docs/photos/home-assistant-green.jpg)
 
 ## How it works
 
