@@ -56,5 +56,3 @@ Run the Ventilation Low, Medium and High scripts. If you have a multimeter, comp
 ## Known limits
 - Open issue: the fan sometimes did not stop after 15 minutes. Cause not yet confirmed.
 - The 15-minute boost script is not included: it is untested.
-
-See [docs/wiring.md](docs/wiring.md) for wiring and measured voltages.
