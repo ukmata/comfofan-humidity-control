@@ -20,15 +20,15 @@ Click a photo to open it at full size.
 
 <table>
 <tr>
-<td align="center" valign="top"><a href="docs/photos/pwm-to-0-10v-module.jpg"><img src="docs/photos/pwm-to-0-10v-module.jpg" width="160" alt="PWM-to-0–10V module (3.3P-10V)"></a><br>PWM-to-0–10V module (3.3P-10V)</td>
-<td align="center" valign="top"><a href="docs/photos/comfofan-fan-interior-pwm-module.jpg"><img src="docs/photos/comfofan-fan-interior-pwm-module.jpg" width="160" alt="Fan interior and PWM module"></a><br>Fan interior and PWM module</td>
-<td align="center" valign="top"><a href="docs/photos/comfofan-pcb-terminals.jpg"><img src="docs/photos/comfofan-pcb-terminals.jpg" width="160" alt="ComfoFan PCB and terminals"></a><br>ComfoFan PCB and terminals</td>
 <td align="center" valign="top"><a href="docs/photos/esp32-board-pin-labels.jpg"><img src="docs/photos/esp32-board-pin-labels.jpg" width="160" alt="ESP32 pin labels"></a><br>ESP32 pin labels</td>
+<td align="center" valign="top"><a href="docs/photos/pwm-to-0-10v-module.jpg"><img src="docs/photos/pwm-to-0-10v-module.jpg" width="160" alt="PWM-to-0–10V module (3.3P-10V)"></a><br>PWM-to-0–10V module (3.3P-10V)</td>
+<td align="center" valign="top"><a href="docs/photos/aqara-temp-humidity-sensor.jpg"><img src="docs/photos/aqara-temp-humidity-sensor.jpg" width="160" alt="Aqara temperature and humidity sensor"></a><br>Aqara temperature and humidity sensor</td>
+<td align="center" valign="top"><a href="docs/photos/wireless-wall-switch.jpg"><img src="docs/photos/wireless-wall-switch.jpg" width="160" alt="Wireless wall switch (RFZ)"></a><br>Wireless wall switch (RFZ)</td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="docs/photos/wireless-wall-switch.jpg"><img src="docs/photos/wireless-wall-switch.jpg" width="160" alt="Wireless wall switch (RFZ)"></a><br>Wireless wall switch (RFZ)</td>
-<td align="center" valign="top"><a href="docs/photos/aqara-temp-humidity-sensor.jpg"><img src="docs/photos/aqara-temp-humidity-sensor.jpg" width="160" alt="Aqara temperature and humidity sensor"></a><br>Aqara temperature and humidity sensor</td>
 <td align="center" valign="top"><a href="docs/photos/home-assistant-green.jpg"><img src="docs/photos/home-assistant-green.jpg" width="160" alt="Home Assistant Green"></a><br>Home Assistant Green</td>
+<td align="center" valign="top"><a href="docs/photos/comfofan-pcb-terminals.jpg"><img src="docs/photos/comfofan-pcb-terminals.jpg" width="160" alt="ComfoFan PCB and terminals"></a><br>ComfoFan PCB and terminals</td>
+<td align="center" valign="top"><a href="docs/photos/comfofan-fan-interior-pwm-module.jpg"><img src="docs/photos/comfofan-fan-interior-pwm-module.jpg" width="160" alt="Fan interior and PWM module"></a><br>Fan interior and PWM module</td>
 </tr>
 </table>
 
