@@ -17,7 +17,7 @@ This project controls a Zehnder ComfoFan S Hygro through its 0–10V input, usin
 
 ![Wireless wall switch for the ComfoFan](docs/photos/wireless-wall-switch.jpg)
 
-Wireless wall switch: buttons 1 and 3 on the left, button 2 and a timer symbol on the right. Buttons 1, 2 and 3 run the fan at speed 1, 2 and 3 for 15 minutes. The timer symbol runs speed 3 for 15 minutes; hold it for a few seconds to run speed 3 for 30 minutes.
+Wireless wall switch (RFZ): buttons 1, 2 and 3 set the fan to speed 1, 2 and 3. In our installation, the runs we noticed lasted about 15 minutes. The RFZ manual lists 10 minutes for a short press of button 3 and 30 minutes for a long press, so timings may differ.
 
 ![Home Assistant Green](docs/photos/home-assistant-green.jpg)
 
