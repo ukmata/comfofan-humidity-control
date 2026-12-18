@@ -18,6 +18,20 @@ Home Assistant sets presets (10%, 50%, 80%) and runs humidity-triggered boosts w
 
 Wireless wall switch: buttons 1 and 3 on the left, button 2 and a timer symbol on the right.
 
+## How it works
+
+**Boost (humidity above 65%):** Between 07:00 and 01:00, if humidity stays above 65% for 2 minutes, the fan runs at 80% and the 45-minute boost timer starts. Boosts don't run overnight.
+
+**Keep-alive (every 5 minutes):** While the timer is running and humidity is still above 65%, the high-speed command is sent again every 5 minutes. This keeps the fan at high speed for the whole boost. The ComfoFan appears to drop back to its default after about 15 minutes without a new command, so the command is sent again.
+
+**Stop (humidity below 55%):** The fan turns off and the timer is cancelled. Turning off at 55% rather than 65% stops the fan switching on and off when humidity hovers near one value.
+
+**Timer finished:** When the 45 minutes end, the fan drops to 10% instead of turning off, so there's still background air flow.
+
+**Scripts:** `ventilation_low` (10%), `ventilation_medium` (50%) and `ventilation_high` (80%) only set the fan speed. They have no timer, so the keep-alive can call them repeatedly without restarting anything.
+
+The 15-minute boost script isn't included. It's untested, and it would need its own timer.
+
 ## Installation
 
 ### 1. Wire the hardware
